@@ -26,7 +26,7 @@ public:
 		v.push_back(d);
 		int c = v.size() - 1;
 		int p = c/2;
-
+		
 		while(p>=1 and v[p] > v[c]){
 			swap(v[p], v[c]);
 			c /= 2;
